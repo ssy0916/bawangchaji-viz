@@ -56,6 +56,24 @@ python backend/app.py              # 直接启动 Uvicorn
 首次启动自动建库并导入 CSV；之后仅在 schema 版本或 CSV 文件 mtime 变化时才重建/重导。
 数据库文件 `backend/bawangchaji.db` 为派生文件，可随时删除后重启自动重建。
 
+## 界面预览
+
+以下截图按页面滚动顺序展示筛选与核心指标、趋势与排行、城市及季节分析、热力图和节假日/优惠效果。
+
+<details>
+<summary>展开查看 5 张大屏截图</summary>
+
+<img src="docs/images/dashboard-01-overview.png" alt="总览、筛选器和核心数据洞察" width="100%">
+
+<img src="docs/images/dashboard-02-trends-and-products.png" alt="月度销量营收趋势、产品销量排名和品类占比" width="100%">
+
+<img src="docs/images/dashboard-03-city-season-weather.png" alt="城市销量、季节对比、天气影响和营销活动效果" width="100%">
+
+<img src="docs/images/dashboard-04-city-product-heatmap.png" alt="城市与产品销量热力图" width="100%">
+
+<img src="docs/images/dashboard-05-holiday-discount.png" alt="节假日对比和折扣对销量的影响" width="100%">
+
+</details>
 ## 环境变量
 
 | 变量 | 默认 | 说明 |
